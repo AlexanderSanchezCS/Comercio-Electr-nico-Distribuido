@@ -15,6 +15,7 @@ El frontend consume únicamente el API Gateway.
 | ms-carrito | 8083 | `carrito_db` | Carrito por usuario; se ejecuta con Docker |
 | ms-notificaciones | 8084 | `notificaciones_db` | Pendiente de integrar: correo por MailHog y WebSocket |
 | ms-usuarios | 8085 | `usuarios_db` | Registro y login con BCrypt; correos `@unl.edu.ec` |
+| ms-consenso | 8086 | — | Simulación BFT de aprobación de órdenes y elección Bully |
 | frontend | 5173 | — | React 18 + Vite |
 
 Cada servicio mantiene su propia base PostgreSQL. La configuración detallada se
