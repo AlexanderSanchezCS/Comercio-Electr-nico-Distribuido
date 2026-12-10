@@ -5,7 +5,7 @@ import { useAuth } from '../../context/AuthContext';
 import { useCarrito } from '../../context/CarritoContext';
 import CampanaNotificaciones from '../notificaciones/CampanaNotificaciones.jsx';
 
-const ENLACES = [['/productos', '◈', 'Productos'], ['/ordenes', '♧', 'Mis órdenes'], ['/carrito', '🛒', 'Carrito']];
+const ENLACES = [['/productos', '◈', 'Productos'], ['/ordenes', '♧', 'Mis órdenes'], ['/carrito', '🛒', 'Carrito'], ['/consenso', '◉', 'Consenso BFT']];
 
 export default function Encabezado() {
   const { usuario, salir } = useAuth();
